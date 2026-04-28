@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Passive Recon Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="container">
+        <h1>🕵️‍♀️ Passive Recon Tool</h1>
+        <p class="subtitle">Analyze robots.txt and sitemap.xml without touching the target</p>
+
+        <div id="input-area">
+            <input type="text" id="url-input" placeholder="Enter domain (e.g. https://example.com)">
+            <button onclick="scan()">Scan</button>
+        </div>
+        <div id="results" class="hidden">
+            <div class="result-section">
+                <h2>🤖 robots.txt</h2>
+                <div id="robots-result"></div>
+            </div>
+
+            <div class="result-section">
+                <h2>🗺️ sitemap.xml</h2>
+                <div id="sitemap-result"></div>
+            </div>
+            <div class="result-section">
+                <h2>🖼️ favicon</h2>
+                <div id="favicon-result"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
